@@ -6,7 +6,7 @@
 
 **Rakund** is a high-performance, cross-platform piano simulator built with a Rust backend and SolidJS frontend.
 
-It's original purpose is to help blindness people to play piano on the computer.
+It's original purpose is to help blind people to play piano on the computer.
 
 ---
 
